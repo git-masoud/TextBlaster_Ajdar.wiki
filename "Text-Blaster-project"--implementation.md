@@ -2,7 +2,7 @@
 ### (A Multi-Player Touchscreen Typing Game)
 <br/>
 
-## [Read the original paper](http://dl.acm.org/citation.cfm?id=2574802&preflayout=tabs)
+## [Original paper](http://dl.acm.org/citation.cfm?id=2574802&preflayout=tabs)
 <br/>
 ## Content
 [Introduction](#intro)

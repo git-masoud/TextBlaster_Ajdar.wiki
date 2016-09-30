@@ -35,7 +35,7 @@ In this paper we describe our implementation of a Multi-player game based on [Te
 
 ![Kiku](/matparsa/TextBlaster_Ajdar/raw/master/Images/i1.jpg?raw=true)
 
-figure 1,Text Blaster: A Multi-player Touchscreen Typing Game (Vertanen, Keith and Emge, Justin and Memmi, Haythem and Kristensson, Per Ola)
+figure,Text Blaster: A Multi-player Touchscreen Typing Game (Vertanen, Keith and Emge, Justin and Memmi, Haythem and Kristensson, Per Ola)
 
 This picture shows a group playing that each player uses an Android mobile device to control their ship. The global state of the game is shown on the large projection wall. This game encourages users to enter text both quickly and accurately.
 
